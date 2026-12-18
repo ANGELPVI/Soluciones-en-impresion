@@ -14,8 +14,10 @@ class Authenticate extends Middleware
      */
     protected function redirectTo($request)
     {
+        // El catálogo no ofrece acceso de usuarios; conserva un destino válido
+        // por si alguna ruta protegida se agrega accidentalmente.
         if (! $request->expectsJson()) {
-            return route('login');
+            return route('inicio');
         }
     }
 }
