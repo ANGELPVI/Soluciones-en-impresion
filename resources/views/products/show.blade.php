@@ -7,11 +7,11 @@
         $beneficiosCompra = collect($beneficiosCompra ?? []);
         $modelo = $producto->modelo ?? ($producto->nombre ?? '');
         $sku = $producto->sku ?? strtoupper($tipo) . '-' . $producto->id;
-        $mensajeCompra = rawurlencode(
-            'Hola, me interesa comprar el producto: ' .
-                $titulo .
-                ' con precio $' .
-                number_format($producto->precio, 2, '.', ','),
+        $urlProducto = url()->current();
+        $mensajeCotizacion = rawurlencode(
+            'Hola, quisiera cotizar ' . $titulo . ' (SKU: ' . $sku . '), cantidad 1.' . "\n" .
+                '¿Me podrían confirmar el precio vigente y si hay existencia? Entiendo que ambos datos están sujetos a confirmación.' . "\n" .
+                $urlProducto,
         );
     @endphp
 
@@ -63,7 +63,8 @@
                 <div class="producto-show-lateral">
                     <div class="producto-show-card-compra">
                         <h1>{{ $titulo }}</h1>
-                        <p class="producto-show-precio">${{ number_format($producto->precio, 2, '.', ',') }} MXN</p>
+                        <p class="producto-show-precio">Precio de referencia: ${{ number_format($producto->precio, 2, '.', ',') }} MXN</p>
+                        <p>Precio y existencia sujetos a confirmación.</p>
 
                         <form action="{{ route('carrito.store') }}" method="POST" class="producto-show-form-carrito">
                             @csrf
@@ -85,14 +86,14 @@
 
                             <button type="submit" id="addProductToCart" class="producto-show-btn-carrito"
                                 @if ($producto->stock <= 0) disabled @endif>
-                                {{ $producto->stock > 0 ? 'Anadir al Carrito' : 'Sin stock disponible' }}
+                                Agregar a la lista de cotización
                             </button>
 
                         </form>
 
-                        <a href="https://wa.me/527581036078?text={{ $mensajeCompra }}" target="_blank" rel="noopener"
+                        <a href="https://wa.me/527581036078?text={{ $mensajeCotizacion }}" target="_blank" rel="noopener"
                             class="producto-show-btn-comprar">
-                            Comprar Ahora
+                            Cotizar ahora por WhatsApp
                         </a>
 
                         @if (session('cart_success'))
@@ -115,7 +116,7 @@
                             <span>Marca: {{ $producto->marca }}</span>
                             <span>Modelo: {{ $modelo }}</span>
                             <span>SKU: {{ $sku }}</span>
-                            <span>Stock: {{ $producto->stock }} piezas</span>
+                            <span>Existencia por confirmar con el vendedor</span>
                         </div>
                     </div>
 
