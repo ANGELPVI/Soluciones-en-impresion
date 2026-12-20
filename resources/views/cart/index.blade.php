@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('sesion')
     <main class="carrito-pagina">
@@ -24,8 +24,8 @@
 
                         <div class="carrito-item-info">
                             <h2>{{ $item->titulo }}</h2>
-                            <p>Precio unitario: ${{ number_format((float) $item->precio_unitario, 2, '.', ',') }}</p>
-                            <span>Cantidad: {{ $item->cantidad }} unidad{{ $item->cantidad === 1 ? '' : 'es' }} ({{ $item->available_stock }} disponibles)</span>
+                            <p>Precio de referencia: ${{ number_format((float) $item->precio_unitario, 2, '.', ',') }}</p>
+                            <span>Cantidad: {{ $item->cantidad }} unidad{{ $item->cantidad === 1 ? '' : 'es' }}. Existencia por confirmar con el vendedor.</span>
                         </div>
 
                         <div class="carrito-item-controles">
@@ -73,28 +73,24 @@
                             ->values()
                             ->map(function ($item, $index) {
                                 return ($index + 1) . '. *' . $item->titulo . "*\n" .
-                                    '   Cantidad: ' . $item->cantidad . "\n" .
-                                    '   Precio unitario: $' . number_format((float) $item->precio_unitario, 2, '.', ',') . " MXN\n" .
-                                    '   Importe: $' . number_format($item->subtotal_cents / 100, 2, '.', ',') . ' MXN';
+                                    '   Cantidad: ' . $item->cantidad;
                             })
                             ->implode("\n\n");
 
-                        $mensajeWhatsApp = "*NUEVA SOLICITUD DE COTIZACIÓN*\n\n" .
-                            "*PRODUCTOS SOLICITADOS*\n\n" .
+                        $mensajeWhatsApp = "Hola, quisiera cotizar los siguientes productos:\n\n" .
                             $detallePedido .
-                            "\n\n*TOTAL ESTIMADO: $" . number_format($totalCents / 100, 2, '.', ',') . " MXN*\n\n" .
-                            'Favor de confirmar disponibilidad y tiempo de entrega.';
+                            "\n\n¿Me podrían confirmar el precio vigente y si hay existencia de cada uno? Entiendo que ambos datos están sujetos a confirmación.";
                     @endphp
 
                     <div class="carrito-resumen">
                         <div class="carrito-total">
-                            <span>Total Productos</span>
+                            <span>Precios de referencia; el importe final se confirma con el vendedor.</span>
                             <strong>${{ number_format($totalCents / 100, 2, '.', ',') }}</strong>
                         </div>
 
                         <a href="https://wa.me/527581036078?text={{ rawurlencode($mensajeWhatsApp) }}"
                             target="_blank" rel="noopener" class="carrito-pedido">
-                            Solicitar cotización
+                            Solicitar cotización por WhatsApp
                         </a>
                     </div>
                 @endif
