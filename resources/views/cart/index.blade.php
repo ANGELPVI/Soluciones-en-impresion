@@ -61,7 +61,7 @@
                 @empty
                     <div class="carrito-vacio">
                         <i class="fa-solid fa-cart-shopping"></i>
-                        <h1>Tu carrito esta vacio</h1>
+                        <h1>Tu lista esta vacia</h1>
                         <p>Agrega impresoras, consumibles o productos de oficina para verlos aqui.</p>
                         <a href="{{ route('impresoras') }}">Ver productos</a>
                     </div>
