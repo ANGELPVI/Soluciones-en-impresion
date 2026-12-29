@@ -19,7 +19,8 @@ class CreateImpresorasTable extends Migration
             $table->string('modelo',50);
             $table->string('marca',50);
             $table->string('img',255);
-            $table->text('Descripcion');
+            $table->text('descripcion');
+            $table->string('estado',50);
             $table->double('precio', $precision = 9, $scale = 2);
             $table->integer('stock');
             $table->timestamps();

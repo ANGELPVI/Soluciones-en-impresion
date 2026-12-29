@@ -35,7 +35,7 @@ class pageController extends Controller
             'impresora',
             route('impresoras'),
             $producto->marca . ' ' . $producto->modelo,
-            $producto->Descripcion
+            $producto->descripcion
         ));
     }
 

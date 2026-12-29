@@ -117,6 +117,7 @@
                             <span>Modelo: {{ $modelo }}</span>
                             <span>SKU: {{ $sku }}</span>
                             <span>Existencia por confirmar con el vendedor</span>
+                            <span>Estado: {{ $producto->estado }}</span>
                         </div>
                     </div>
 
