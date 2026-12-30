@@ -117,6 +117,9 @@
                             <span>Modelo: {{ $modelo }}</span>
                             <span>SKU: {{ $sku }}</span>
                             <span>Existencia por confirmar con el vendedor</span>
+                            @if ($tipo==='impresora')
+                            <span>Estado: {{ $producto->estado }}</span>
+                            @endif
                         </div>
                     </div>
 

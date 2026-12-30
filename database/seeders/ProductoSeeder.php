@@ -17,7 +17,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgQItbOmEUxryM2etkkfd05J8ZnW0dlRZyZQ&s', 
         'precio' => 4500.50, 
         'stock' => 12, 
-        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 40 ppm | Rendimiento: 3,000 págs | 110V-127V'
+        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 40 ppm | Rendimiento: 3,000 págs | 110V-127V',
+        'estado' => 'Nuevo',
     ],
     [
         'modelo' => 'EcoTank L3210', 
@@ -25,7 +26,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://http2.mlstatic.com/D_Q_NP_697608-MLA99495432038_112025-O.webp', 
         'precio' => 3899.00, 
         'stock' => 20, 
-        'desc' => 'Tanque de Tinta Color | Multifuncional | Velocidad: 33 ppm | Rendimiento: 4,500 págs | 100V-240V'
+        'desc' => 'Tanque de Tinta Color | Multifuncional | Velocidad: 33 ppm | Rendimiento: 4,500 págs | 100V-240V',
+        'estado' => 'Nuevo'
     ],
     [
         'modelo' => 'Pixma G3110', 
@@ -33,7 +35,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://http2.mlstatic.com/D_NQ_NP_833994-MLA99449825754_112025-O.webp', 
         'precio' => 3450.00, 
         'stock' => 8, 
-        'desc' => 'Tanque de Tinta Color | Wi-Fi | Velocidad: 8.8 ipm | Rendimiento: 6,000 págs | 100V-240V'
+        'desc' => 'Tanque de Tinta Color | Wi-Fi | Velocidad: 8.8 ipm | Rendimiento: 6,000 págs | 100V-240V',
+        'estado' => 'Reacondicionada',
     ],
     [
         'modelo' => 'Brother HL-L2350DW', 
@@ -41,7 +44,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://manuals.plus/wp-content/uploads/2023/09/brother-HL-L2350DW-Monochrome-Compact-Laser-Printer-Featured-Image.jpg', 
         'precio' => 2900.00, 
         'stock' => 15, 
-        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 32 ppm | Dúplex automático | 110V-120V'
+        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 32 ppm | Dúplex automático | 110V-120V',
+        'estado' => 'Nuevo',
     ],
     [
         'modelo' => 'WorkForce WF-2830', 
@@ -49,7 +53,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://mediaserver.goepson.com/adaptivemedia/rendition?id=10e71473a39d98886bca61d487ed6d2cc9cab5a7&vid=10e71473a39d98886bca61d487ed6d2cc9cab5a7&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=wf2830_left-paper-doc-feeder_690x460', 
         'precio' => 2100.00, 
         'stock' => 10, 
-        'desc' => 'Cartuchos de Tinta Color | Wi-Fi y ADF | Velocidad: 10 ppm | Rendimiento: ~250 págs | 100V-240V'
+        'desc' => 'Cartuchos de Tinta Color | Wi-Fi y ADF | Velocidad: 10 ppm | Rendimiento: ~250 págs | 100V-240V',
+        'estado' => 'Reacondicionada',
     ],
     [
         'modelo' => 'Color LaserJet Pro M255dw', 
@@ -57,7 +62,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://www.myoffice.qa/cdn/shop/files/1_ec684e21-fe3d-4efe-aac3-794ccc08798f_800x.jpg?v=1689151256', 
         'precio' => 7200.00, 
         'stock' => 5, 
-        'desc' => 'Láser a Color | Usa Tóner | Velocidad: 22 ppm | Rendimiento: 1,350 págs | 110V-127V'
+        'desc' => 'Láser a Color | Usa Tóner | Velocidad: 22 ppm | Rendimiento: 1,350 págs | 110V-127V',
+        'estado' => 'Nuevo',
     ],
     [
         'modelo' => 'EcoTank L121', 
@@ -65,7 +71,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://mediaserver.goepson.com/adaptivemedia/rendition?id=04596ba661a6150934c0b71cebc2def3cc4c4a08&vid=04596ba661a6150934c0b71cebc2def3cc4c4a08&prid=1200Wx1200H&clid=SAPDAM&prclid=banner&assetDescr=EcoTank-L121-690x460-1', 
         'precio' => 2600.00, 
         'stock' => 25, 
-        'desc' => 'Tanque de Tinta Color | Solo impresión | Velocidad: 9 ipm | Rendimiento: 4,500 págs | 100V-240V'
+        'desc' => 'Tanque de Tinta Color | Solo impresión | Velocidad: 9 ipm | Rendimiento: 4,500 págs | 100V-240V',
+        'estado' => 'Nuevo',
     ],
     [
         'modelo' => 'Smart Tank 515', 
@@ -73,7 +80,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://mx-media.hptiendaenlinea.com/catalog/product/a/z/azure_1tj09a_2imagenprincipalsintexto.jpg', 
         'precio' => 4100.00, 
         'stock' => 14, 
-        'desc' => 'Tanque de Tinta Color | Wi-Fi y Bluetooth | Velocidad: 11 ppm | Rendimiento: 6,000 págs | 100V-240V'
+        'desc' => 'Tanque de Tinta Color | Wi-Fi y Bluetooth | Velocidad: 11 ppm | Rendimiento: 6,000 págs | 100V-240V',
+        'estado' => 'Nuevo',
     ],
     [
         'modelo' => 'imageCLASS LBP6030w', 
@@ -81,7 +89,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://securitysolution.shop/cdn/shop/files/Lbp6030w-1_1080x.jpg?v=1694625343', 
         'precio' => 2300.00, 
         'stock' => 18, 
-        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 19 ppm | Diseño Compacto Wi-Fi | 110V-127V'
+        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 19 ppm | Diseño Compacto Wi-Fi | 110V-127V',
+        'estado' => 'Reacondicionada',
     ],
     [
         'modelo' => 'Phaser 3020', 
@@ -89,7 +98,8 @@ class ProductoSeeder extends Seeder
         'img' => 'https://www.recis.com.mx/wp-content/uploads/2019/12/IMPRESORA-XEROX-PHASER-3020..jpg', 
         'precio' => 2750.00, 
         'stock' => 7, 
-        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 21 ppm | Rendimiento: 1,500 págs | 110V-127V'
+        'desc' => 'Láser Monocromo | Usa Tóner | Velocidad: 21 ppm | Rendimiento: 1,500 págs | 110V-127V',
+        'estado' => 'Pasando copias',
     ]
 ];
 
@@ -101,6 +111,7 @@ class ProductoSeeder extends Seeder
                 'marca' => $imp['marca'],
                 'img' => $imp['img'],
                 'Descripcion' => $imp['desc'],
+                'Estado' => $imp['estado'],
                 'precio' => $imp['precio'],
                 'stock' => $imp['stock'],
                 'created_at' => now(),
